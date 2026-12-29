@@ -1064,7 +1064,6 @@ input[type=submit] {
 .hTagcloud a:visited {
     padding: 6px 10px;
     border-radius: 3px;
-    color: #fff !important;
   }
 
   /* @group ----- Items/Search ----- */
@@ -1438,7 +1437,7 @@ input[type=submit] {
     color: #3C3C31;
   }
   .blue .exhibit .tags a {
-    color: #79b9e3;
+    color: #226fa1;
   }
   .blue .exhibit-section-nav a {
     color: #554;
@@ -1507,22 +1506,22 @@ input[type=submit] {
     color: #3C3C31;
   }
   .blue .vvv-popular a, .blue .vvv-popular a:visited {
-    color: #7ac;
+    color: #226fa1;
   }
   .blue .vvvv-popular a, .blue .vvvv-popular a:visited {
-    color: #7ac;
+    color: #226fa1;
   }
   .blue .vvvvv-popular a, .blue .vvvvv-popular a:visited {
-    color: #79b9e3;
+    color: #226fa1;
   }
   .blue .vvvvvv-popular a, .blue .vvvvvv-popular a:visited {
-    color: #79b9e3;
+    color: #226fa1;
   }
   .blue .vvvvvvv-popular a, .blue .vvvvvvv-popular a:visited {
-    color: #79b9e3;
+    color: #226fa1;
   }
   .blue .vvvvvvvv-popular a, .blue .vvvvvvvv-popular a:visited {
-    color: #79b9e3;
+    color: #226fa1;
   }
   .blue .pagination_current {
     color: #cca;
@@ -1655,7 +1654,7 @@ input[type=submit] {
     border: 1px solid #b3ad9c;
   }
   .fall div.tags a:link {
-    color: #d2ab40;
+    color: #770000;
   }
   .fall div.tags a:hover {
     color: #770000;
@@ -1751,6 +1750,7 @@ input[type=submit] {
   }
   .fall .hTagcloud a {
     background-color: #d2ab40;
+    color: #221111;
     text-decoration: none;
   }
   .fall .hTagcloud a:visited {
@@ -1860,6 +1860,11 @@ input[type=submit] {
   }
   .spring .tags a:hover {
     color: #ccdd44;
+  }
+  .spring .item .tags a:hover,
+.spring .exhibit .tags a:hover,
+.spring .tags .secondary-nav a:hover {
+    color: #555e11;
   }
   .spring .item,
 .spring .collection,
@@ -2035,68 +2040,17 @@ input[type=submit] {
 .spring #secondary .exhibit-page-nav .current a {
     color: #634;
   }
-  .spring .popular a {
-    color: #3F8080;
+  .spring .hTagcloud a {
     text-decoration: none;
   }
-  .spring .popular a:visited {
-    color: #777;
-  }
-  .spring .v-popular a {
+  .spring .hTagcloud a:link {
     color: #3F8080;
-    text-decoration: none;
   }
-  .spring .v-popular a:visited {
-    color: #777;
+  .spring .hTagcloud a:visited {
+    color: #707066;
   }
-  .spring .vv-popular a {
-    color: #3F8080;
-    text-decoration: none;
-  }
-  .spring .vv-popular a:visited {
-    color: #777;
-  }
-  .spring .vvv-popular a {
-    color: #3F8080;
-    text-decoration: none;
-  }
-  .spring .vvv-popular a:visited {
-    color: #777;
-  }
-  .spring .vvvv-popular a {
-    color: #3F8080;
-    text-decoration: none;
-  }
-  .spring .vvvv-popular a:visited {
-    color: #777;
-  }
-  .spring .vvvvv-popular a {
-    color: #3F8080;
-    text-decoration: none;
-  }
-  .spring .vvvvv-popular a:visited {
-    color: #777;
-  }
-  .spring .vvvvvv-popular a {
-    color: #3F8080;
-    text-decoration: none;
-  }
-  .spring .vvvvvv-popular a:visited {
-    color: #777;
-  }
-  .spring .vvvvvvv-popular a {
-    color: #3F8080;
-    text-decoration: none;
-  }
-  .spring .vvvvvvv-popular a:visited {
-    color: #777;
-  }
-  .spring .vvvvvvvv-popular a {
-    color: #3F8080;
-    text-decoration: none;
-  }
-  .spring .vvvvvvvv-popular a:visited {
-    color: #777;
+  .spring .hTagcloud a:hover, .spring .hTagcloud a:focus {
+    color: #1a030c;
   }
   .spring .pagination li a {
     color: #1a030c;

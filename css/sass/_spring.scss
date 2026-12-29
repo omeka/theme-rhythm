@@ -87,6 +87,12 @@ label,
 
 .tags a:hover{color:$green;}
 
+.item .tags a:hover,
+.exhibit .tags a:hover,
+.tags .secondary-nav a:hover {
+    color: darken($green, 35%);
+}
+
 .item,
 .collection,
 .exhibit,
@@ -312,15 +318,14 @@ ul.title-list li{color:#543;}
 #secondary .exhibit-page-nav .current a {
     color:#634;
 }
-.popular a{color: $spring-item;text-decoration:none;} .popular a:visited {color: #777;}
-.v-popular a{color: $spring-item;text-decoration:none;} .v-popular a:visited {color: #777;}
-.vv-popular a{color: $spring-item;text-decoration:none;} .vv-popular a:visited {color: #777;}
-.vvv-popular a{color: $spring-item;text-decoration:none;} .vvv-popular a:visited {color: #777;}
-.vvvv-popular a{color: $spring-item;text-decoration:none;} .vvvv-popular a:visited {color: #777;}
-.vvvvv-popular a{color: $spring-item;text-decoration:none;} .vvvvv-popular a:visited {color: #777;}
-.vvvvvv-popular a{color: $spring-item;text-decoration:none;} .vvvvvv-popular a:visited {color: #777;}
-.vvvvvvv-popular a{color: $spring-item;text-decoration:none;} .vvvvvvv-popular a:visited {color: #777;}
-.vvvvvvvv-popular a{color: $spring-item;text-decoration:none;} .vvvvvvvv-popular a:visited {color: #777;}
+.hTagcloud a {
+    text-decoration: none;
+
+    &:link {color: $spring-item;}
+    &:visited {color: $secondary-gray;}
+    &:hover,
+    &:focus {color: $spring-text;}
+}
 .pagination li a {color: $spring-text;} 
 .pagination_current,
 .pagination li a:hover,

@@ -118,7 +118,7 @@ label,
 }
 
 div.tags a:link {
-    color: $gold;
+    color: $red;
 } 
 
 div.tags a:hover {
@@ -262,6 +262,7 @@ footer footer-text {
 
 .hTagcloud a {
     background-color: $gold;
+    color: $fall-text;
     text-decoration: none;
 }
 
