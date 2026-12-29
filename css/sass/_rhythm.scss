@@ -229,7 +229,7 @@ p.tagline {color:#fff;}
 
 /* @group ----- RHYTHM: Exhibits ----- */    
 .exhibit .tags {color:$text-brown}
-.exhibit .tags a{color:$blue;}
+.exhibit .tags a {color: darken($blue, 30%);}
 
 .exhibit-section-nav a {color:$rhythm-bg;}
 .exhibit-section-nav a:hover{color: $secondary-tan;}
@@ -283,12 +283,12 @@ ul.title-list li{
 .popular a, .popular a:visited {color: $text-brown;} 
 .v-popular a, .v-popular a:visited {color: $text-brown;}
 .vv-popular a, .vv-popular a:visited {color: $text-brown;}
-.vvv-popular a, .vvv-popular a:visited {color: #7ac;}
-.vvvv-popular a, .vvvv-popular a:visited {color: #7ac;}
-.vvvvv-popular a, .vvvvv-popular a:visited {color: $blue;}
-.vvvvvv-popular a, .vvvvvv-popular a:visited {color: $blue;}
-.vvvvvvv-popular a, .vvvvvvv-popular a:visited {color: $blue;}
-.vvvvvvvv-popular a, .vvvvvvvv-popular a:visited {color: $blue;}
+.vvv-popular a, .vvv-popular a:visited {color: darken($blue, 30%);}
+.vvvv-popular a, .vvvv-popular a:visited {color: darken($blue, 30%);}
+.vvvvv-popular a, .vvvvv-popular a:visited {color: darken($blue, 30%);}
+.vvvvvv-popular a, .vvvvvv-popular a:visited {color: darken($blue, 30%);}
+.vvvvvvv-popular a, .vvvvvvv-popular a:visited {color: darken($blue, 30%);}
+.vvvvvvvv-popular a, .vvvvvvvv-popular a:visited {color: darken($blue, 30%);}
 
 /* @end */
 
